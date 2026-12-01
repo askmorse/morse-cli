@@ -1,0 +1,44 @@
+{
+  "name": "@askmorse/cli",
+  "version": "0.1.0",
+  "description": "Private, uncensored AI in your terminal. Chat, pipe, and shell help on Morse's OpenAI-compatible API, or any other.",
+  "type": "module",
+  "bin": {
+    "morse": "bin/morse.mjs",
+    "askmorse": "bin/morse.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "ai",
+    "cli",
+    "llm",
+    "terminal",
+    "uncensored",
+    "uncensored-ai",
+    "uncensored-llm",
+    "private-ai",
+    "privacy",
+    "openai-compatible",
+    "tee",
+    "morse"
+  ],
+  "homepage": "https://trymorse.ai/inference",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/askmorse/morse-cli.git"
+  },
+  "bugs": "https://github.com/askmorse/morse-cli/issues",
+  "license": "MIT",
+  "author": "Watermark Labs, Inc."
+}
