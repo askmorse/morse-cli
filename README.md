@@ -3,7 +3,7 @@
 **Private, uncensored AI in your terminal.** Ask, pipe, chat and get shell commands from uncensored open models, on an API that keeps no logs, with one flag to keep a request inside an attested hardware enclave.
 
 ```sh
-npx @askmorse/cli "explain this regex: ^(?=.*\d)(?=.*[a-z]).{8,}$"
+npx github:askmorse/morse-cli "explain this regex: ^(?=.*\d)(?=.*[a-z]).{8,}$"
 ```
 
 - **Uncensored by default.** The default model is an uncensored one, picked from the live model list, so it stays current on its own. Uncensored models need a plan or credits you bought; until then it starts on the newest standard model and tells you so.
@@ -17,9 +17,9 @@ npx @askmorse/cli "explain this regex: ^(?=.*\d)(?=.*[a-z]).{8,}$"
 Needs Node 18.17 or later.
 
 ```sh
-npm install -g @askmorse/cli     # gives you the `morse` command
+npm install -g github:askmorse/morse-cli     # gives you the `morse` command
 # or run it without installing:
-npx @askmorse/cli "hello"
+npx github:askmorse/morse-cli "hello"
 ```
 
 Get an API key at [console.trymorse.ai](https://console.trymorse.ai) (API keys), then:
