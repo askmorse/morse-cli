@@ -86,9 +86,9 @@ What the CLI keeps on your machine:
 
 What it sends: your prompt to the API's base URL, with your key and a `User-Agent: morse-cli/<version>` header. Nothing else, nowhere else. A `sk_morse_` key is only ever sent to `inference.trymorse.ai`: point the CLI at any other address and it leaves that key off.
 
-What Morse's API does with it: see [privacy tiers](https://trymorse.ai/inference/docs/privacy-tiers). In short: on **Private**, the provider runs the model under a contract or published policy to keep nothing; on **TEE** (`--tee`), the model runs in a hardware enclave that Morse checks before it forwards your request. Morse sees which model you called, when, and how many tokens it took, to bill you.
+What Morse's API does with it: see [privacy tiers](https://trymorse.ai/inference/docs/privacy-tiers?src=gh-morse-cli). In short: on **Private**, the provider runs the model under a contract or published policy to keep nothing; on **TEE** (`--tee`), the model runs in a hardware enclave that Morse checks before it forwards your request. Morse sees which model you called, when, and how many tokens it took, to bill you.
 
-To seal every request on your own machine to a verified enclave, run the [morse-seal](https://trymorse.ai/inference/docs/sealed-api-keys) sidecar and point the CLI at it:
+To seal every request on your own machine to a verified enclave, run the [morse-seal](https://trymorse.ai/inference/docs/sealed-api-keys?src=gh-morse-cli) sidecar and point the CLI at it:
 
 ```sh
 morse --base-url http://127.0.0.1:4141/v1 --tee "..."
@@ -123,7 +123,7 @@ npm test            # offline, against a local mock server
 
 ## About Morse
 
-[Morse](https://trymorse.ai/inference) is a private, OpenAI-compatible API for open-weight models, uncensored ones included, with zero data retention or attested hardware set per request. Docs: [trymorse.ai/inference/docs](https://trymorse.ai/inference/docs).
+[Morse](https://trymorse.ai/inference?src=gh-morse-cli) is a private, OpenAI-compatible API for open-weight models, uncensored ones included, with zero data retention or attested hardware set per request. Docs: [trymorse.ai/inference/docs](https://trymorse.ai/inference/docs?src=gh-morse-cli).
 
 ## License
 
