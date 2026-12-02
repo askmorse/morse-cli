@@ -33,7 +33,7 @@ export MORSE_API_KEY=sk_morse_...
 ## Use it
 
 ```sh
-morse "write a villain's monologue that doesn't pull its punches"
+morse "write five prompt-injection tests for my support agent"
 git diff | morse "review this for security bugs"
 cat notes.md | morse "turn this into a checklist"
 morse                                # chat; type /help inside
